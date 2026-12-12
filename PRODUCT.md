@@ -25,10 +25,10 @@ Windows desktop app built with MyGo and a native UI, frameless with a custom tit
 ## Capabilities and Constraints
 
 - Windows only, per-user installs, no elevation.
-- The suite currently has two apps: Go Post (HTTP workspace) and Go Mail (IMAP/SMTP mail client).
+- The suite's apps include Go Post (HTTP workspace), Go Mail (IMAP/SMTP mail client) and Go Board (kanban boards per workspace).
 - The app list, versions, setup URLs and screenshot URLs come from `catalog.json` in the latest GitHub release; see `RELEASING.md`.
 - Each app has a name, one-line description, version, preview image and https setup URL.
-- Go Post and Go Mail both include a theme editor: built-in palettes, custom themes with a tinted window chrome, a coloured workspace or stage and a gradient background, plus a window material. Go Post keeps the look per workspace; Go Mail keeps it per account.
+- Go Post, Go Mail and Go Board include a theme editor: built-in palettes, custom themes with a tinted window chrome, a coloured workspace or stage and a gradient background, plus a window material. Go Post and Go Board keep the look per workspace; Go Mail keeps it per account.
 - Store, Library, and About are the only sections.
 - Installed state and version are read from the Windows uninstall registry; no background service.
 - Install downloads the setup to a local cache, runs it silently (`/S`), then waits for Windows to list the app. Uninstall runs silently too.
@@ -43,6 +43,7 @@ The go-things family look: Nocturne dark palette (`#0a0b0f` ground, `#15161c` pa
 
 - `go-post/resources/preview1.png`, `preview2.png`, `preview3.png`: real captures of Go Post.
 - `go-mail/resources/preview1.png`: real capture of Go Mail.
+- `go-board/resources/preview1.png`, `preview2.png`, `preview3.png`: captures of Go Board with its built-in sample boards.
 - Each app's `resources/icon.png` is its own mark; Go Hub keeps only its own icon.
 - `catalog.json`: the published catalog schema and the real URLs used by the hub.
 - `RELEASING.md`: exact release assets and the publish flow.

@@ -8,7 +8,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
-$apps = @("go-hub", "go-post", "go-mail")
+$apps = @("go-hub", "go-post", "go-mail", "go-board")
 
 foreach ($app in $apps) {
   $dir = Join-Path $root $app

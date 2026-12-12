@@ -8,9 +8,10 @@ machine, and can be built from this repository.
 |---|---|
 | <img src="go-post/resources/icon.png" width="48" alt="Go Post icon"> **[Go Post](go-post/README.md)** | Send HTTP requests, organise them in collections, and switch between environments. |
 | <img src="go-mail/resources/icon.png" width="48" alt="Go Mail icon"> **[Go Mail](go-mail/README.md)** | Read and send mail over IMAP/SMTP with several accounts and provider presets. |
+| <img src="go-board/resources/icon.png" width="48" alt="Go Board icon"> **[Go Board](go-board/README.md)** | Plan work on kanban boards, with a separate set of boards for every workspace. |
 | <img src="go-hub/resources/icon.png" width="48" alt="Go Hub icon"> **[Go Hub](go-hub/README.md)** | A store for the suite: install, update and launch the apps from a release catalog. |
 
-Both Go Post and Go Mail let you customise how the app looks: pick Dark, Light, System or one of the extra palettes, or build your own theme with a tinted window chrome, a coloured workspace/stage and a soft gradient background, plus a desktop window material. Go Post keeps the look per workspace; Go Mail keeps it per account.
+Go Post, Go Mail and Go Board let you customise how the app looks: pick Dark, Light, System or one of the extra palettes, or build your own theme with a tinted window chrome, a coloured workspace/stage and a soft gradient background, plus a desktop window material. Go Post and Go Board keep the look per workspace; Go Mail keeps it per account.
 
 ## Download
 
@@ -25,6 +26,7 @@ automatically when you change theme.
 |---|---|---|
 | Go Post | <img src="go-post/resources/preview1.png" width="360" alt="Go Post, dark"> | <img src="go-post/resources/preview-light1.png" width="360" alt="Go Post, light"> |
 | Go Mail | <img src="go-mail/resources/preview1.png" width="360" alt="Go Mail, dark"> | <img src="go-mail/resources/preview-light1.png" width="360" alt="Go Mail, light"> |
+| Go Board | <img src="go-board/resources/preview1.png" width="360" alt="Go Board, dark"> | <img src="go-board/resources/preview-light1.png" width="360" alt="Go Board, light"> |
 | Go Hub | <img src="go-hub/resources/preview1.png" width="360" alt="Go Hub, dark"> | <img src="go-hub/resources/preview-light1.png" width="360" alt="Go Hub, light"> |
 
 ## Build everything

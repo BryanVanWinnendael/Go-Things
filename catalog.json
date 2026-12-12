@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-12",
   "apps": [
     {
       "id": "gopost",
@@ -75,6 +75,43 @@
       ],
       "icon": "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-mail/resources/icon.png",
       "accent": "#2b3b79"
+    },
+    {
+      "id": "goboard",
+      "name": "Go Board",
+      "short": "Kanban boards",
+      "featured": false,
+      "tagline": "Plan work on kanban boards, with a separate set of boards for every workspace.",
+      "facts": ["Kanban boards", "Workspaces", "Local-first"],
+      "features": [
+        "Boards with lanes and cards you drag between them",
+        "A separate set of boards for every workspace",
+        "Labels, due dates, descriptions and checklists on cards",
+        "Card limits per lane",
+        "Filter cards by text or label",
+        "Customise the theme and look: palettes, your own themes, workspace colour and window material",
+        "Local-first: no account, no cloud"
+      ],
+      "version": "1.0.0",
+      "identifier": "com.bryanvanwinnendael.goboard",
+      "exe": "go-board.exe",
+      "setup": "https://github.com/BryanVanWinnendael/Go-Things/releases/latest/download/go-board-setup-1.0.0-amd64.exe",
+      "preview": "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview1.png",
+      "hero": "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview1.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview1.png",
+        "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview2.png",
+        "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview3.png"
+      ],
+      "previewLight": "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview-light1.png",
+      "heroLight": "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview-light1.png",
+      "screenshotsLight": [
+        "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview-light1.png",
+        "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview-light2.png",
+        "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/preview-light3.png"
+      ],
+      "icon": "https://raw.githubusercontent.com/BryanVanWinnendael/Go-Things/main/go-board/resources/icon.png",
+      "accent": "#ff7058"
     }
   ],
   "hub": {

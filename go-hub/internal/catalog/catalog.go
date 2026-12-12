@@ -48,7 +48,7 @@ func ReleaseAsset(name string) string {
 
 // AppAsset points at an app's own resources/ folder in the repository.
 func AppAsset(id, name string) string {
-	folder := map[string]string{"gopost": "go-post", "gomail": "go-mail"}[id]
+	folder := map[string]string{"gopost": "go-post", "gomail": "go-mail", "goboard": "go-board"}[id]
 	if folder == "" {
 		folder = id
 	}
@@ -204,7 +204,34 @@ var Fallback = []App{
 		Icon:             AppAsset("gomail", "icon.png"),
 		Accent:           "#2b3b79",
 	},
-}
+	{
+		ID:      "goboard",
+		Name:    "Go Board",
+		Short:   "Kanban boards",
+		Tagline: "Plan work on kanban boards, with a separate set of boards for every workspace.",
+		Facts:   []string{"Kanban boards", "Workspaces", "Local-first"},
+		Features: []string{
+			"Boards with lanes and cards you drag between them",
+			"A separate set of boards for every workspace",
+			"Labels, due dates, descriptions and checklists on cards",
+			"Card limits per lane",
+			"Filter cards by text or label",
+			"Customise the theme and look: palettes, your own themes, workspace colour and window material",
+			"Local-first: no account, no cloud",
+		},
+		Version:          "1.0.0",
+		Identifier:       "com.bryanvanwinnendael.goboard",
+		ExeName:          "go-board.exe",
+		Setup:            ReleaseAsset("go-board-setup-1.0.0-amd64.exe"),
+		Preview:          AppAsset("goboard", "preview1.png"),
+		Hero:             AppAsset("goboard", "preview1.png"),
+		Screenshots:      []string{AppAsset("goboard", "preview1.png"), AppAsset("goboard", "preview2.png"), AppAsset("goboard", "preview3.png")},
+		PreviewLight:     AppAsset("goboard", "preview-light1.png"),
+		HeroLight:        AppAsset("goboard", "preview-light1.png"),
+		ScreenshotsLight: []string{AppAsset("goboard", "preview-light1.png"), AppAsset("goboard", "preview-light2.png"), AppAsset("goboard", "preview-light3.png")},
+		Icon:             AppAsset("goboard", "icon.png"),
+		Accent:           "#ff7058",
+	}}
 
 // Featured is the catalog's featured section, in catalog order.
 func Featured(apps []App) []App {

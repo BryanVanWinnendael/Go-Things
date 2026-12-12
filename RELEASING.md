@@ -28,6 +28,15 @@ go-mail/resources/
   preview-light1.png
   preview-light2.png
   preview-light3.png
+
+go-board/resources/
+  icon.png
+  preview1.png
+  preview2.png
+  preview3.png
+  preview-light1.png
+  preview-light2.png
+  preview-light3.png
 ```
 
 Use the same convention for every app: `icon.png` plus numbered `previewN.png` files. `preview1.png` is the featured/hero shot; the rest appear in the SCREENS gallery. A `preview-lightN.png` file is the same screen in Daylight mode; Go Hub shows it when the user picks Day (or Auto on a light desktop). Light files are optional — a catalog without them keeps using the dark pictures in both themes.
@@ -67,7 +76,7 @@ Go Hub checks the catalog on launch. `Ctrl/Cmd+R` in the hub forces another chec
 
 ## Updating Go Hub itself
 
-`catalog.json` has a small `hub` object with just its `version` and `setup` URL. Go Hub is **not** in the `apps` list, so it does not appear in the store or Library like Go Post and Go Mail. When `hub.version` is newer than the running hub, the store shows an Update banner; the setup closes the running hub before replacing its files, so the update finishes after the hub reopens.
+`catalog.json` has a small `hub` object with just its `version` and `setup` URL. Go Hub is **not** in the `apps` list, so it does not appear in the store or Library like the other apps. When `hub.version` is newer than the running hub, the store shows an Update banner; the setup closes the running hub before replacing its files, so the update finishes after the hub reopens.
 
 To ship a hub update, bump **all three** version numbers together:
 
